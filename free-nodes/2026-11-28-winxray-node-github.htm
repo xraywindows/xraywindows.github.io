@@ -181,16 +181,6 @@
         混淆方式决定流量伪装特性，不同方式适应不同封锁环境。常用方式如 tls1.2_ticket_auth 模拟 HTTPS，http_simple 模拟 HTTP 请求，根据环境选择可提高抗封锁能力。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow 的 TUN 模式适合哪些应用？</h5></div>
-    <div class="panel-body">
-        TUN 模式拦截系统 IP 层流量，可实现全局代理。适合游戏、视频、浏览器和其他全局应用，实现低延迟和稳定连接，保证所有流量通过代理节点，提高访问速度和稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 连接延迟过高该如何优化？</h5></div>
-    <div class="panel-body">
-        可尝试切换传输协议（如 WS、gRPC）、调整 MTU 或启用 MUX 多路复用功能。同时检查服务器地理位置、带宽和延迟，并选择最优节点以降低延迟。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Hiddify Next 的 Web 面板有什么用途？</h5></div>
     <div class="panel-body">
         Hiddify Next 自带 Web 管理面板，管理员可通过浏览器管理用户、监控流量、生成订阅链接并部署节点。无需命令行操作，极大提高管理效率。<hr />    </div>
@@ -199,16 +189,6 @@
     <div class="panel-heading"><h5>Clash for Android 如何导入订阅并自动更新？</h5></div>
     <div class="panel-body">
         在 Clash for Android 的配置界面中选择“配置文件”→“新建配置”，粘贴订阅链接即可。启用自动更新功能后，软件会定期检查订阅源是否有新节点，并在后台自动替换旧配置，保持节点最新状态。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2RayN 订阅更新后节点重复如何清理？</h5></div>
-    <div class="panel-body">
-        V2RayN 在导入订阅时有时会产生重复节点，可以点击右键菜单选择“删除重复项”。若仍存在旧节点缓存，可清空配置文件夹内的 history.json 并重新导入订阅，保证节点列表整洁。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的节点导入是否支持批量 URL？</h5></div>
-    <div class="panel-body">
-        支持。Nekoray 可通过订阅 URL 批量导入节点，并定期更新。用户无需手动添加每个节点，保证节点列表始终最新，提高使用效率和便利性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的混淆参数如何选择才能兼顾速度与隐蔽性？</h5></div>
@@ -223,7 +203,27 @@
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekoray 的订阅更新支持自动导入节点吗？</h5></div>
     <div class="panel-body">
-        支持。Nekoray 可以通过订阅 URL 自动下载节点，并根据用户配置更新本地节点列表。定期更新确保节点始终可用，减少手动维护的麻烦，提高使用便利性。    </div>
+        支持。Nekoray 可以通过订阅 URL 自动下载节点，并根据用户配置更新本地节点列表。定期更新确保节点始终可用，减少手动维护的麻烦，提高使用便利性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess 连接延迟过高该如何优化？</h5></div>
+    <div class="panel-body">
+        可尝试切换传输协议（如 WS、gRPC）、调整 MTU 或启用 MUX 多路复用功能。同时检查服务器地理位置、带宽和延迟，并选择最优节点以降低延迟。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的节点导入是否支持批量 URL？</h5></div>
+    <div class="panel-body">
+        支持。Nekoray 可通过订阅 URL 批量导入节点，并定期更新。用户无需手动添加每个节点，保证节点列表始终最新，提高使用效率和便利性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mellow 的 TUN 模式适合哪些应用？</h5></div>
+    <div class="panel-body">
+        TUN 模式拦截系统 IP 层流量，可实现全局代理。适合游戏、视频、浏览器和其他全局应用，实现低延迟和稳定连接，保证所有流量通过代理节点，提高访问速度和稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2RayN 订阅更新后节点重复如何清理？</h5></div>
+    <div class="panel-body">
+        V2RayN 在导入订阅时有时会产生重复节点，可以点击右键菜单选择“删除重复项”。若仍存在旧节点缓存，可清空配置文件夹内的 history.json 并重新导入订阅，保证节点列表整洁。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -271,16 +271,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-winxray-node-share.htm" title="「11月22日」最高速度21.2M/S，2026年Xray每天更新免费机场订阅节点链接">「11月22日」最高速度21.2M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-27.htm" title="「11月27日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接">「11月27日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-latest-winxray-node.htm" title="「11月8日」最高速度19.6M/S，2026年Xray每天更新免费机场订阅节点链接">「11月8日」最高速度19.6M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-12-1.htm" title="「12月1日」最高速度19.7M/S，2026年Xray每天更新免费机场订阅节点链接">「12月1日」最高速度19.7M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-winxray-node-2026-11-5.htm" title="「11月5日」最高速度22.7M/S，2025年Xray每天更新免费机场订阅节点链接">「11月5日」最高速度22.7M/S，2025年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-free-subscribe-node.htm" title="「11月12日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接">「11月12日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-19.htm" title="「11月19日」最高速度21.1M/S，2026年Xray每天更新免费机场订阅节点链接">「11月19日」最高速度21.1M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-winxray-github.htm" title="「11月18日」最高速度22.1M/S，2026年Xray每天更新免费机场订阅节点链接">「11月18日」最高速度22.1M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-20-latest-winxray-node.htm" title="「11月20日」最高速度19.8M/S，2026年Xray每天更新免费机场订阅节点链接">「11月20日」最高速度19.8M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/winxray-node-2026-11-3.htm" title="「11月3日」最高速度20.3M/S，2025年Xray每天更新免费机场订阅节点链接">「11月3日」最高速度20.3M/S，2025年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-23.htm" title="「10月23日」最高速度19.9M/S，2025年Xray每天更新免费机场订阅节点链接">「10月23日」最高速度19.9M/S，2025年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-winxray-node-github.htm" title="「11月28日」最高速度19.8M/S，2026年Xray每天更新免费机场订阅节点链接">「11月28日」最高速度19.8M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/today-winxray-node-2026-11-9.htm" title="「11月9日」最高速度21.4M/S，2026年Xray每天更新免费机场订阅节点链接">「11月9日」最高速度21.4M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/winxray-github-2026-11-29.htm" title="「11月29日」最高速度21.5M/S，2026年Xray每天更新免费机场订阅节点链接">「11月29日」最高速度21.5M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="「11月15日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接">「11月15日」最高速度19.2M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-free-subscribe-node.htm" title="「10月28日」最高速度21.5M/S，2025年Xray每天更新免费机场订阅节点链接">「10月28日」最高速度21.5M/S，2025年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-30-free-subscribe-node.htm" title="「11月30日」最高速度20.5M/S，2026年Xray每天更新免费机场订阅节点链接">「11月30日」最高速度20.5M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-winxray-windows.htm" title="「10月16日」最高速度19.9M/S，2025年Xray每天更新免费机场订阅节点链接">「10月16日」最高速度19.9M/S，2025年Xray每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/winxray-node-2026-12-3.htm" title="「12月3日」最高速度18.9M/S，2026年Xray每天更新免费机场订阅节点链接">「12月3日」最高速度18.9M/S，2026年Xray每天更新免费机场订阅节点链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -292,10 +292,10 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
